@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #F5F1E8;
+  --bg-card: #FFFDF8;
+  --bg-muted: #EAE3D2;
+  --ink-primary: #1C1F1D;
+  --ink-secondary: #5A625E;
+  --dex-crimson: #E53935;
+  --dex-teal: #00A896;
+  --dex-amber: #F4A261;
+  --dex-forest: #2E7D32;
+}
+
+@theme inline {
+  --color-paper: #F5F1E8;
+  --color-card: #FFFDF8;
+  --color-muted: #EAE3D2;
+  --color-ink: #1C1F1D;
+  --color-ink-soft: #5A625E;
+  --color-crimson: #E53935;
+  --color-teal: #00A896;
+  --color-amber: #F4A261;
+  --color-forest: #2E7D32;
+
+  --font-display: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-paper);
+  color: var(--ink-primary);
+  font-family: var(--font-plus-jakarta), "Plus Jakarta Sans", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-space-grotesk), "Space Grotesk", sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+/* Tactile design primitives */
+.dex-card {
+  background-color: var(--bg-card);
+  border: 2px solid var(--ink-primary);
+  border-radius: 0.75rem;
+  box-shadow: 4px 4px 0px var(--ink-primary);
+}
+
+.dex-card-sm {
+  background-color: var(--bg-card);
+  border: 2px solid var(--ink-primary);
+  border-radius: 0.625rem;
+  box-shadow: 3px 3px 0px var(--ink-primary);
+}
+
+.dex-btn {
+  border: 2px solid var(--ink-primary);
+  border-radius: 0.5rem;
+  font-weight: 700;
+  box-shadow: 3px 3px 0px var(--ink-primary);
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+.dex-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px var(--ink-primary);
+}
+
+.dex-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px var(--ink-primary);
+}
+
+.dex-dot-grid {
+  background-color: #FFFDF8;
+  background-image: radial-gradient(#1C1F1D22 1.25px, transparent 1.25px);
+  background-size: 14px 14px;
+}
+
+.dex-slate-stripes {
+  background-color: #2B302D;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #2B302D,
+    #2B302D 10px,
+    #343A36 10px,
+    #343A36 20px
+  );
+}
+
+.dex-paper-grid {
+  background-color: #F5F1E8;
+  background-image: radial-gradient(#1C1F1D14 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+@keyframes dex-scan-sweep {
+  0% {
+    top: 6%;
+  }
+  50% {
+    top: 88%;
+  }
+  100% {
+    top: 6%;
+  }
+}
+
+.dex-scan-laser {
+  animation: dex-scan-sweep 1.8s ease-in-out infinite;
+}
+
+@keyframes dex-pulse-led {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.dex-led-pulse {
+  animation: dex-pulse-led 2.2s ease-in-out infinite;
+}
+
+/* Hide scrollbars cleanly inside horizontal pill strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <!-- Ground bar -->
+  <rect x="34" y="264" width="332" height="18" rx="9" fill="#EAE3D2" stroke="#1C1F1D" stroke-width="4"/>
+  <!-- Aerial prop roots -->
+  <g stroke="#5D4037" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M98 168 L94 264"/>
+    <path d="M126 172 L120 264"/>
+    <path d="M276 172 L284 264"/>
+    <path d="M306 164 L312 264"/>
+  </g>
+  <g stroke="#1C1F1D" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M95 170 L91 264"/>
+    <path d="M101 170 L97 264"/>
+    <path d="M123 174 L117 264"/>
+    <path d="M279 174 L287 264"/>
+    <path d="M309 166 L315 264"/>
+  </g>
+  <!-- Main trunk -->
+  <path d="M168 264 L178 168 L156 144 L244 144 L222 168 L234 264 Z" fill="#8D6E63" stroke="#1C1F1D" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M192 264 L196 176 M212 264 L208 188" stroke="#1C1F1D" stroke-width="3"/>
+  <!-- Canopy puffs -->
+  <circle cx="110" cy="144" r="46" fill="#4CAF50" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="290" cy="144" r="46" fill="#4CAF50" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="152" cy="112" r="54" fill="#2E7D32" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="248" cy="112" r="54" fill="#2E7D32" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="200" cy="94" r="62" fill="#4CAF50" stroke="#1C1F1D" stroke-width="5"/>
+  <!-- Inner canopy fill to unify silhouette -->
+  <ellipse cx="200" cy="126" rx="108" ry="44" fill="#4CAF50"/>
+  <!-- Leaf highlight arcs -->
+  <path d="M158 78 Q174 62 198 66" stroke="#AED581" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M226 88 Q244 80 264 90" stroke="#AED581" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M88 134 Q102 120 120 124" stroke="#AED581" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <!-- Tiny red banyan figs -->
+  <g fill="#E53935" stroke="#1C1F1D" stroke-width="2.5">
+    <circle cx="144" cy="142" r="6"/>
+    <circle cx="212" cy="116" r="6"/>
+    <circle cx="268" cy="138" r="6"/>
+    <circle cx="184" cy="150" r="5"/>
+    <circle cx="110" cy="162" r="5"/>
+    <circle cx="294" cy="158" r="5"/>
+  </g>
+</svg>

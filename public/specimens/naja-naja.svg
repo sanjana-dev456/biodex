@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <ellipse cx="200" cy="274" rx="126" ry="18" fill="#EAE3D2" stroke="#1C1F1D" stroke-width="3"/>
+  <!-- Coiled base -->
+  <path d="M102 252 C102 228, 298 228, 298 252 C298 274, 102 274, 102 252 Z" fill="#6D4C41" stroke="#1C1F1D" stroke-width="5"/>
+  <path d="M124 236 C124 216, 276 216, 276 236 C276 254, 124 254, 124 236 Z" fill="#8D6E63" stroke="#1C1F1D" stroke-width="5"/>
+  <!-- Tail tip peeking out -->
+  <path d="M294 252 C320 250, 330 236, 318 228" stroke="#6D4C41" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M294 252 C320 250, 330 236, 318 228" stroke="#1C1F1D" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Expanded Hood -->
+  <path d="M168 224 C156 184, 110 158, 112 108 C114 66, 152 44, 200 44 C248 44, 286 66, 288 108 C290 158, 244 184, 232 224 Z" fill="#A1887F" stroke="#1C1F1D" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Ventral pale scales -->
+  <path d="M174 224 L174 108 C174 78, 226 78, 226 108 L226 224 Z" fill="#F5F1E8" stroke="#1C1F1D" stroke-width="4"/>
+  <g stroke="#1C1F1D" stroke-width="2.5">
+    <line x1="176" y1="146" x2="224" y2="146"/>
+    <line x1="176" y1="164" x2="224" y2="164"/>
+    <line x1="176" y1="182" x2="224" y2="182"/>
+    <line x1="176" y1="200" x2="224" y2="200"/>
+  </g>
+  <!-- Spectacle mark on hood sides -->
+  <circle cx="144" cy="112" r="14" fill="none" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="144" cy="112" r="5" fill="#FFFDF8" stroke="#1C1F1D" stroke-width="2.5"/>
+  <circle cx="256" cy="112" r="14" fill="none" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="256" cy="112" r="5" fill="#FFFDF8" stroke="#1C1F1D" stroke-width="2.5"/>
+  <path d="M144 128 Q162 146 174 134 M256 128 Q238 146 226 134" stroke="#1C1F1D" stroke-width="4" fill="none"/>
+  <!-- Head & eyes -->
+  <ellipse cx="200" cy="88" rx="34" ry="26" fill="#6D4C41" stroke="#1C1F1D" stroke-width="5"/>
+  <circle cx="184" cy="84" r="6" fill="#F4A261" stroke="#1C1F1D" stroke-width="3"/>
+  <circle cx="184" cy="84" r="2.5" fill="#1C1F1D"/>
+  <circle cx="216" cy="84" r="6" fill="#F4A261" stroke="#1C1F1D" stroke-width="3"/>
+  <circle cx="216" cy="84" r="2.5" fill="#1C1F1D"/>
+  <!-- Forked crimson tongue -->
+  <path d="M200 108 L200 130 M200 130 L191 140 M200 130 L209 140" stroke="#E53935" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>
